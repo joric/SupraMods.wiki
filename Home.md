@@ -1,3 +1,17 @@
 Welcome to the SupraMods wiki!
 
-* Currently not in its own wiki: https://github.com/joric/SupraTools/wiki
+* SupraTools wiki: https://github.com/joric/SupraTools/wiki
+
+I also worked on BP mods, but Lua is just cleaner. You also would have to package for exact engine version.
+
+See https://youtu.be/fB3yT85XhVA
+
+* To mark chunks, tick `Generate Chunks` in project settings and `Allow ChunkID Assignments` in Editor settings.
+* To package unreference chunks, tick "Cook everything in the project content directory (ignore list of maps below)".
+* If material doesn't work (e.g. retainer box mask) untick "share material shader code" in project settings.
+
+Currently implements the minimap circular mask clipping material.
+
+Known issues:
+
+* Does not load material if unused by mod (existing retainer box is uninitialized).
