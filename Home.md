@@ -10,6 +10,9 @@ Tutorial for BP Mods in UE4SS: https://youtu.be/fB3yT85XhVA
 
 Currently implements the minimap circular mask clipping material. Uses [Minimap_dev.lua](https://github.com/joric/SupraTools/blob/main/Scripts/Minimap_dev.lua).
 
+The problem is there's no simple clipping material in the available engine resources or in the game. You can't create new materials in runtime and
+`/Engine/EngineMaterials/Widget3DPassThrough.Widget3DPassThrough` only has ONE input, we need at least one `Texture` parameter for the UMG Retainer Box (it prerenders there) and one `Mask` parameter.
+
 Known issues:
 
 * Does not load material if unused by mod (existing retainer box is uninitialized).
