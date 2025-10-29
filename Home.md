@@ -17,4 +17,4 @@ Known issues:
 
 * Does not load material if unused by mod (I have to put BP retainer box on screen first).
 
-![Screenshot 2025-10-30 025021](https://github.com/user-attachments/assets/4340f360-ef62-4b9a-9af4-821d184f176c)
+![Screenshot 2025-10-30 025021](https://github.com/user-attachments/assets/329ae0d2-6662-4e28-8afb-09b6b6610dec)
