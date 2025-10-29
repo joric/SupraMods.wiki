@@ -15,6 +15,6 @@ The problem is there's no simple clipping material in the available engine resou
 
 Known issues:
 
-* Does not load material if unused by mod (existing retainer box is uninitialized).
+* Does not load material if unused by mod (I have to put BP retainer box on screen first).
 
 ![Screenshot 2025-10-30 025021](https://github.com/user-attachments/assets/4340f360-ef62-4b9a-9af4-821d184f176c)
