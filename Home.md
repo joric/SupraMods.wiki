@@ -1,6 +1,6 @@
 Welcome to the SupraMods wiki! Also see [SupraTools](https://github.com/joric/SupraTools/wiki) wiki.
 
-I also worked on BP mods, but Lua is just cleaner. You also would have to package for exact engine version.
+This is experimental, I worked on BP mods, but Lua is just cleaner. You also would have to package for exact engine version.
 
 See https://youtu.be/fB3yT85XhVA
 
