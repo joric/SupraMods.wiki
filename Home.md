@@ -6,7 +6,7 @@ Tutorial for BP Mods in UE4SS: https://youtu.be/fB3yT85XhVA
 
 * To mark chunks, tick `Generate Chunks` in project settings and `Allow ChunkID Assignments` in Editor settings.
 * To package unreference chunks, tick "Cook everything in the project content directory (ignore list of maps below)".
-* If material doesn't work (e.g. retainer box mask) untick "share material shader code" in project settings.
+* If material doesn't work (e.g. retainer box mask) try unticking "share material shader code" in project settings.
 
 Currently implements the minimap circular mask clipping material. Uses [Minimap_dev.lua](https://github.com/joric/SupraTools/blob/main/Scripts/Minimap_dev.lua).
 
