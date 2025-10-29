@@ -2,7 +2,7 @@ Welcome to the SupraMods wiki! Also see [SupraTools](https://github.com/joric/Su
 
 This is experimental, I worked on BP mods, but Lua is just cleaner. You also would have to package for exact engine version.
 
-See https://youtu.be/fB3yT85XhVA
+Tutorial for BP Mods in UE4SS: https://youtu.be/fB3yT85XhVA
 
 * To mark chunks, tick `Generate Chunks` in project settings and `Allow ChunkID Assignments` in Editor settings.
 * To package unreference chunks, tick "Cook everything in the project content directory (ignore list of maps below)".
