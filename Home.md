@@ -16,7 +16,7 @@ _UE4SS BP system is based on RussellJ's, this tutorial video is applicable for c
 
 ### Steps
 
-1. Create folder `Mods/YourMod` in the content folder. Create actor blueprint `ModActor` in this folder.
+1. Create folder `Mods/<ModName>` in the content folder. Create actor blueprint `ModActor` in this folder.
 2. Add `PreBeginPlay` and `PostBeginPlay` custom actions for the `ModActor`. Use `CreateWidget` in `PostBeginPlay`.
 3. Tick `Generate Chunks` in project settings, tick `Allow ChunkID Assignments` in Editor settings.
 4. Select assets you want to export, then `Asset Actions...` - `Assign to Chunk...` (I use 69 for all assets).
