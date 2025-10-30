@@ -2,6 +2,9 @@ Welcome to the SupraMods wiki! Also see [SupraTools](https://github.com/joric/Su
 
 This is experimental, I worked on BP mods, but Lua is just cleaner. You also would have to package for exact engine version.
 
+![Screenshot 2025-10-30 050437](https://github.com/user-attachments/assets/41f77ee5-f3f7-4353-a1c1-7febe4bd0132)
+<br>_Screenshot_
+
 Tutorial for BP Mods in UE4SS: https://youtu.be/fB3yT85XhVA
 
 * To mark chunks, tick `Generate Chunks` in project settings and `Allow ChunkID Assignments` in Editor settings.
@@ -17,7 +20,5 @@ Known issues:
 
 * Does not load material if unused by mod (I have to put BP retainer box on screen first).
 
-This is a real screenshot, no editing:
 
-![Screenshot 2025-10-30 050437](https://github.com/user-attachments/assets/41f77ee5-f3f7-4353-a1c1-7febe4bd0132)
-
+Texture2D /SupraAssets/Materials/Icons/Quests/BlueRune.BlueRune
