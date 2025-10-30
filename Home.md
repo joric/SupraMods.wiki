@@ -32,7 +32,7 @@ _UE4SS BP system is based on RussellJ's, this tutorial video is applicable for c
 
 ### Tips
 
-* To package unreference chunks, tick "Cook everything in the project content directory (ignore list of maps below)".
+* To package unreferenced chunks, tick "Cook everything in the project content directory (ignore list of maps below)".
 * If material doesn't work (e.g. retainer box mask) try unticking "share material shader code" in project settings.
 
 ### Resources
