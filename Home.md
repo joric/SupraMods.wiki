@@ -12,7 +12,7 @@ The problem is there's no simple clipping material in the available engine resou
 
 ## Issues
 
-* Does not load material if unused by mod. The only fix is to put BP retainer box on screen first. I create a Retainer Box with `Visibility: Hidden`, assign the clipping material to it, and spawn it in `PostBeginPlay`, and then it works. I wish there was a better way to do this.
+* Does not load material if unused by mod. The only fix is to put BP retainer box on screen first. I create a Retainer Box with `Visibility: Hidden`, assign the clipping material to it, and spawn it in `PostBeginPlay`, and then it works. I wish there was a better way to do this. Apparently material shaders are not compiled in the mod, despite the state of `Share material shader code` in the project settings.
 
 ## Setup
 
