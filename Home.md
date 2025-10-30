@@ -20,5 +20,4 @@ Known issues:
 
 * Does not load material if unused by mod (I have to put BP retainer box on screen first).
 
-
-Texture2D /SupraAssets/Materials/Icons/Quests/BlueRune.BlueRune
+To use in-game textures (e.g. `/SupraAssets/Materials/Icons/Quests/BlueRune.BlueRune`) from mod you have to dummy textures in editor.
