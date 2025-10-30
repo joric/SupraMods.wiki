@@ -14,7 +14,7 @@ Apparently the game does not compile material if it is unused in the mod. So you
 
 ## Building
 
-Just use `build.cmd` to package, `install.cmd` to copy binaries, or `test.cmd` to do everything above and run the game.
+Use `build.cmd` to package, `install.cmd` to copy binaries, or `test.cmd` to do everything above and run the game.
 
 ## Development
 
