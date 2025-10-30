@@ -35,7 +35,7 @@ _UE4SS BP system is based on RussellJ's, this tutorial video is applicable for c
 * To package unreference chunks, tick "Cook everything in the project content directory (ignore list of maps below)".
 * If material doesn't work (e.g. retainer box mask) try unticking "share material shader code" in project settings.
 
-### Textures
+### Resources
 
 To use in-game textures (e.g. `/SupraAssets/Materials/Icons/Quests/BlueRune.BlueRune`) from mod you have to dummy textures in editor. E.g. create a 1x1 png texture and make multiple copies of it under game paths, just don't export it. To have paths starting from `/SupraAssets` instead of `/Game` create a plugin (Edit - Plugins - Add - Content Only) and name it `SupraAssets`, then move textures to the plugin folder in the Content Browser. Same goes for the materials and other resources.
 
