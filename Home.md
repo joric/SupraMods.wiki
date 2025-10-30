@@ -10,7 +10,7 @@ This is experimental, I worked on BP mods, but Lua is just cleaner. You also wou
 There are no clipping materials in the game and 
 `/Engine/EngineMaterials/Widget3DPassThrough.Widget3DPassThrough` only has ONE input, we need at least one `Mask` parameter and one `Texture` parameter for the UMG Retainer Box that it uses as a render target, so we have to create a custom material and it's only possible with a BP mod.
 
-Apparently the game does not compile material if it is unused in the mod. So you create a Retainer Box with `Visibility: Hidden`, assign the clipping material to it, spawn it in `PostBeginPlay`, then it works. May be a Retainer Box issue. Unticking `Share material shader code` does not help.
+Apparently the game does not compile material if it is unused in the mod. So you create a Retainer Box with `Visibility: Hidden`, assign the clipping material to it, spawn it in `PostBeginPlay`, then it works. May be a Retainer Box issue. 
 
 ## Setup
 
