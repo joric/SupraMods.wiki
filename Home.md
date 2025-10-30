@@ -7,10 +7,10 @@ This is experimental, I worked on BP mods, but Lua is just cleaner. You also wou
 
 * Currently implements the minimap circular mask clipping material. Uses [Minimap_dev.lua](https://github.com/joric/SupraTools/blob/main/Scripts/Minimap_dev.lua).
 
-The problem is there's no simple clipping material in the available engine resources or in the game. You can't create new materials in runtime and
+The problem is that we NEED to create a material for the circular mask. You can't create new materials in runtime and
 `/Engine/EngineMaterials/Widget3DPassThrough.Widget3DPassThrough` only has ONE input, we need at least one `Mask` parameter and one `Texture` parameter for the UMG Retainer Box that it uses as a render target.
 
-It does not load material if unused by mod. The only fix is to put BP retainer box on screen first. I create a Retainer Box with `Visibility: Hidden`, assign the clipping material to it, and spawn it in `PostBeginPlay`, and then it works. Apparently material shaders are not compiled in the mod, no matter the state of `Share material shader code` in the project settings.
+Still, apparently the game does not compile material if it is unused in the mod. So I created a Retainer Box with `Visibility: Hidden`, assigned the clipping material to it, and spawn it in `PostBeginPlay`, and then it works. It does not rely on `Share material shader code` in the project settings.
 
 ## Setup
 
