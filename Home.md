@@ -38,5 +38,5 @@ The problem is there's no simple clipping material in the available engine resou
 
 Known issues:
 
-* Does not load material if unused by mod (I have to put BP retainer box on screen first). The only fix is to create a retainer box with visibility Hidden property, and spawn it in `PostBeginPlay` then it works.
+* Does not load material if unused by mod. The only fix is to put BP retainer box on screen first. I create a Retainer Box with `Visibility: Hidden`, assign the clipping material to it, and spawn it in `PostBeginPlay`, and then it works. 
 
