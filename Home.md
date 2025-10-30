@@ -12,7 +12,11 @@ There are no clipping materials in the game and
 
 Apparently the game does not compile material if it is unused in the mod. So you create a Retainer Box with `Visibility: Hidden`, assign the clipping material to it, spawn it in `PostBeginPlay`, then it works. May be a Retainer Box issue. 
 
-## Setup
+## Building
+
+Just use `build.cmd`, `install.cmd` or `test.cmd`.
+
+## Development
 
 ### Video
 
