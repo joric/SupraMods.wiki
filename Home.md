@@ -7,20 +7,33 @@ This is experimental, I worked on BP mods, but Lua is just cleaner. You also wou
 
 ## Setup
 
-Tutorial for BP Mods in UE4SS: https://youtu.be/fB3yT85XhVA
+### Video
 
-* To mark chunks, tick `Generate Chunks` in project settings and `Allow ChunkID Assignments` in Editor settings.
+[![](http://i3.ytimg.com/vi/fB3yT85XhVA/hqdefault.jpg)](https://youtu.be/fB3yT85XhVA)
+
+### Steps
+
+1. Create folder `Mods/YourMod` in the content folder. Create actor blueprint `ModActor` in this folder.
+2. Add `PreBeginPlay` and `PostBeginPlay` custom actions for the `ModActor`. Use `CreateWidget` in `PostBeginPlay`.
+3. Tick `Generate Chunks` in project settings, tick `Allow ChunkID Assignments` in Editor settings.
+4. Select assets you want to export, then `Asset Actions...` - `Assign to Chunk...` (I use 69 for all assets).
+5. Package project, copy *69 pak/ucas/utoc to the `LogicMods` UE4SS folder, run the game.
+
+### Tips
+
 * To package unreference chunks, tick "Cook everything in the project content directory (ignore list of maps below)".
 * If material doesn't work (e.g. retainer box mask) try unticking "share material shader code" in project settings.
+
+### Textures
+
+To use in-game textures (e.g. `/SupraAssets/Materials/Icons/Quests/BlueRune.BlueRune`) from mod you have to dummy textures in editor. E.g. create a 1x1 png texture and use it everywere just don't export it. To have paths starting from `/SupraAssets` instead of `/Game` create a plugin (Edit - Plugins - Add - Content Only) and name it `SupraAssets`, then move resources to the plugin folder in the Content Browser.
+
+## History
 
 Currently implements the minimap circular mask clipping material. Uses [Minimap_dev.lua](https://github.com/joric/SupraTools/blob/main/Scripts/Minimap_dev.lua).
 
 The problem is there's no simple clipping material in the available engine resources or in the game. You can't create new materials in runtime and
 `/Engine/EngineMaterials/Widget3DPassThrough.Widget3DPassThrough` only has ONE input, we need at least one `Mask` parameter and one `Texture` parameter for the UMG Retainer Box that it uses as a render target.
-
-### Textures
-
-To use in-game textures (e.g. `/SupraAssets/Materials/Icons/Quests/BlueRune.BlueRune`) from mod you have to dummy textures in editor. E.g. create a 1x1 png texture and use it everywere just don't export it. To have paths starting from `/SupraAssets` instead of `/Game` create a plugin (Edit - Plugins - Add - Content Only) and name it `SupraAssets`, then move resources to the plugin folder in the Content Browser.
 
 ## Issues
 
