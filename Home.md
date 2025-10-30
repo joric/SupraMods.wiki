@@ -10,7 +10,7 @@ This is experimental, I worked on BP mods, but Lua is just cleaner. You also wou
 The problem is that we NEED to create a material for the circular mask. You can't create new materials in runtime and
 `/Engine/EngineMaterials/Widget3DPassThrough.Widget3DPassThrough` only has ONE input, we need at least one `Mask` parameter and one `Texture` parameter for the UMG Retainer Box that it uses as a render target.
 
-Still, apparently the game does not compile material if it is unused in the mod. So I created a Retainer Box with `Visibility: Hidden`, assigned the clipping material to it, and spawn it in `PostBeginPlay`, and then it works. It does not rely on `Share material shader code` in the project settings.
+Still, apparently the game does not compile material if it is unused in the mod. So I created a Retainer Box with `Visibility: Hidden`, assigned the clipping material to it, and spawn it in `PostBeginPlay`, and then it works. Does not rely on `Share material shader code` in the project settings.
 
 ## Setup
 
