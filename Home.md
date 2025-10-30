@@ -36,7 +36,7 @@ Currently implements the minimap circular mask clipping material. Uses [Minimap_
 The problem is there's no simple clipping material in the available engine resources or in the game. You can't create new materials in runtime and
 `/Engine/EngineMaterials/Widget3DPassThrough.Widget3DPassThrough` only has ONE input, we need at least one `Mask` parameter and one `Texture` parameter for the UMG Retainer Box that it uses as a render target.
 
-Known issues:
+### Issues
 
-* Does not load material if unused by mod. The only fix is to put BP retainer box on screen first. I create a Retainer Box with `Visibility: Hidden`, assign the clipping material to it, and spawn it in `PostBeginPlay`, and then it works. 
+* Does not load material if unused by mod. The only fix is to put BP retainer box on screen first. I create a Retainer Box with `Visibility: Hidden`, assign the clipping material to it, and spawn it in `PostBeginPlay`, and then it works. I wish there was a better way to do this.
 
