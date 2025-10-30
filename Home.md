@@ -10,7 +10,7 @@ This is experimental BP Mod for Supraworld (as opposed to pure Lua mods). It nee
 There are no clipping materials in the game and 
 `/Engine/EngineMaterials/Widget3DPassThrough.Widget3DPassThrough` only has ONE input (Retainer uses `Texture` as RT), so we have to create a custom material and it's only possible with a BP mod.
 
-Apparently the game does not compile material if it is unused in the mod. So you create a Retainer Box with `Visibility: Hidden`, assign the clipping material to it, spawn it in `PostBeginPlay`, then it works. May be a Retainer Box issue. 
+Apparently, engine does not compile material if it is unreferenced in the mod. So you create a Retainer Box with `Visibility: Hidden`, assign the clipping material to it, spawn it in `PostBeginPlay`, then it works. May be a Retainer Box issue. 
 
 ## Building
 
