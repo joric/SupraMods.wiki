@@ -20,7 +20,7 @@ The problem is there's no simple clipping material in the available engine resou
 
 ### Textures
 
-To use in-game textures (e.g. `/SupraAssets/Materials/Icons/Quests/BlueRune.BlueRune`) from mod you have to dummy textures in editor. E.g. create a 1x1 png texture and use it everywere just don't export it. To have paths starting from `/SupraAssets' instead of `/Game` create a plugin (Edit - Plugins - Add - Content Only) and name it `SupraAssets`, then move resources to the plugin folder in the Content Browser.
+To use in-game textures (e.g. `/SupraAssets/Materials/Icons/Quests/BlueRune.BlueRune`) from mod you have to dummy textures in editor. E.g. create a 1x1 png texture and use it everywere just don't export it. To have paths starting from `/SupraAssets` instead of `/Game` create a plugin (Edit - Plugins - Add - Content Only) and name it `SupraAssets`, then move resources to the plugin folder in the Content Browser.
 
 ## Issues
 
