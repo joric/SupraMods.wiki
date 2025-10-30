@@ -5,6 +5,8 @@ Welcome to the SupraMods wiki! Also see [SupraTools](https://github.com/joric/Su
 
 This is experimental, I worked on BP mods, but Lua is just cleaner. You also would have to package for exact engine version.
 
+## Setup
+
 Tutorial for BP Mods in UE4SS: https://youtu.be/fB3yT85XhVA
 
 * To mark chunks, tick `Generate Chunks` in project settings and `Allow ChunkID Assignments` in Editor settings.
@@ -16,8 +18,10 @@ Currently implements the minimap circular mask clipping material. Uses [Minimap_
 The problem is there's no simple clipping material in the available engine resources or in the game. You can't create new materials in runtime and
 `/Engine/EngineMaterials/Widget3DPassThrough.Widget3DPassThrough` only has ONE input, we need at least one `Mask` parameter and one `Texture` parameter for the UMG Retainer Box that it uses as a render target.
 
-Known issues:
+### Textures
+
+To use in-game textures (e.g. `/SupraAssets/Materials/Icons/Quests/BlueRune.BlueRune`) from mod you have to dummy textures in editor. E.g. create a 1x1 png texture and use it everywere just don't export it. To have paths starting from `/SupraAssets' instead of `/Game` create a plugin (Edit - Plugins - Add - Content Only) and name it `SupraAssets`, then move resources to the plugin folder in the Content Browser.
+
+## Issues
 
 * Does not load material if unused by mod (I have to put BP retainer box on screen first).
-
-To use in-game textures (e.g. `/SupraAssets/Materials/Icons/Quests/BlueRune.BlueRune`) from mod you have to dummy textures in editor.
