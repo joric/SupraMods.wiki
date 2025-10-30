@@ -3,7 +3,7 @@ Welcome to the SupraMods wiki! Also see [SupraTools](https://github.com/joric/Su
 ![Screenshot 2025-10-30 050437](https://github.com/user-attachments/assets/41f77ee5-f3f7-4353-a1c1-7febe4bd0132)
 <br>_Screenshot_
 
-This is experimental BP Mod for Supraworld (I usually prefer Lua, it's cleaner and doesn't need building for engine version).
+This is experimental BP Mod for Supraworld (as opposed to Lua mods). BP Mods need building for the exact engine version.
 
 * Currently implements the minimap circular mask clipping material. Uses [Minimap_dev.lua](https://github.com/joric/SupraTools/blob/main/Scripts/Minimap_dev.lua).
 
