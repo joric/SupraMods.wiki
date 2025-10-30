@@ -8,7 +8,11 @@ Welcome to the SupraMods wiki! Also see [SupraTools](https://github.com/joric/Su
 
 ### Video
 
+From https://docs.ue4ss.com/dev/feature-overview/blueprint-modloader.html
+
 [![](http://i3.ytimg.com/vi/fB3yT85XhVA/hqdefault.jpg)](https://youtu.be/fB3yT85XhVA)
+
+_UE4SS BP system is based on RussellJ's, this tutorial video is applicable for creating a blueprint mod for UE4SS._
 
 ### Steps
 
