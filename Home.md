@@ -14,7 +14,7 @@ Apparently, engine does not compile material if it is unreferenced or unused in 
 
 ## Building
 
-Use `build.cmd` to package, `install.cmd` to copy binaries, or `test.cmd` to do everything above and run the game.
+Use `build.cmd` to package, `install.cmd` to copy binaries, or `test.cmd` to build, copy and run the game.
 
 ## Development
 
