@@ -41,5 +41,5 @@ _UE4SS BP system is based on RussellJ's, this tutorial video is applicable for c
 
 ### Resources
 
-To use in-game textures (e.g. `/SupraAssets/Materials/Icons/Quests/BlueRune.BlueRune`) from mod you have to dummy textures in editor. E.g. create a 1x1 png texture, make multiple copies of it and reference to them without exporting. To have paths starting from `/SupraAssets` instead of `/Game` create a plugin (Edit - Plugins - Add - Content Only) and name it `SupraAssets`, then move textures to the plugin folder in the Content Browser. Same goes for the materials and other resources.
+To use in-game textures (e.g. `/SupraAssets/Materials/Icons/Quests/BlueRune.BlueRune`) from mod you have to dummy textures in editor. E.g. create a 1x1 png texture, populate project folders with its copies and reference to them. To have paths starting from `/SupraAssets` instead of `/Game` create a plugin (Edit - Plugins - Add - Content Only) and name it `SupraAssets`, then move textures to the plugin folder in the Content Browser. Same goes for the materials and other resources.
 
